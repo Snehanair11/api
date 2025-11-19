@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Machine Learning Basics", "category": "AI" },
+  { "id": 2, "name": "Node.js Fundamentals", "category": "Backend" },
+  { "id": 3, "name": "Express.js Routing", "category": "Backend" },
+  { "id": 4, "name": "Database Design", "category": "Database" },
+  { "id": 5, "name": "Data Structures", "category": "Computer Science" },
+  { "id": 6, "name": "React Components", "category": "Frontend" }
+]
